@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #02040a;
+  color: white;
+}
+
+/* GRID */
+body::before {
+  content: "";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(#00ffe022 1px, transparent 1px),
+              linear-gradient(90deg, #00ffe022 1px, transparent 1px);
+  background-size: 40px 40px;
+  z-index: -1;
+}
+
+.container {
+  padding: 20px;
+}
+
+/* TITLE */
+.title {
+  font-size: 36px;
+}
+
+.title span {
+  color: #00ffe0;
+  text-shadow: 0 0 15px #00ffe0;
+}
+
+/* FORM */
+.form {
+  display: flex;
+  gap: 10px;
+  border: 1px solid #00ffe055;
+  padding: 10px;
+  margin: 20px 0;
+}
+
+.form input {
+  flex: 1;
+  padding: 10px;
+  background: transparent;
+  border: none;
+  border-right: 1px solid #00ffe033;
+  color: white;
+}
+
+.form button {
+  color: #00ffe0;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.stats div {
+  flex: 1;
+  border: 1px solid #00ffe055;
+  padding: 15px;
+  text-align: center;
+}
+
+.stats h2 {
+  color: #00ffe0;
+}
+
+/* TABLE */
+.table-container {
+  border: 1px solid #00ffe055;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+}
+
+th {
+  padding: 12px;
+  color: #00ffe0;
+  border-bottom: 1px solid #00ffe055;
+  text-align: left;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #111;
+}
+
+td:nth-child(2) {
+  color: #ffcc66;
+}
+
+/* STATUS */
+.pass {
+  color: #00ff88;
+  border: 1px solid #00ff88;
+  padding: 3px 8px;
+}
+
+.fail {
+  color: red;
+  border: 1px solid red;
+  padding: 3px 8px;
+}
+
+/* INPUT */
+td input {
+  width: 60px;
+  padding: 5px;
+  background: transparent;
+  border: 1px solid #00ffe055;
+  color: white;
+}
+
+td button {
+  margin-left: 5px;
+  border: 1px solid #00ffe055;
+  background: transparent;
+  color: #00ffe0;
+  padding: 5px 10px;
+}
+
+/* HOVER */
+tr:hover {
+  background: rgba(0, 255, 224, 0.05);
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .form {
+    flex-direction: column;
+  }
+
+  .stats {
+    flex-direction: column;
+  }
+}
